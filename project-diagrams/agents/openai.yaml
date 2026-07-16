@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Diagrams"
+  short_description: "生成普通项目四图与 AI 项目五图的 draw.io 源图"
+  default_prompt: "使用 $project-diagrams 为当前项目生成普通四图或 AI 五图，并输出可编辑 draw.io 源文件。"
